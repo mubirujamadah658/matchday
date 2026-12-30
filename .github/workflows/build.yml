@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       NEXT_PUBLIC_FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+      NEXT_PUBLIC_POLL_SECONDS: 900
       GS: ${{ secrets.GOOGLE_SERVICES_JSON }}
     steps:
       - uses: actions/checkout@v4
